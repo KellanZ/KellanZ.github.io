@@ -18,6 +18,6 @@ python3 _build.py
 - `assets/main.js` adds search (press `/`), theme and motion controls, figure previews and clipboard actions.
 - `file/` keeps the existing S&P paper URLs. Update `sitemap.xml` when adding pages or PDFs.
 - The local Outfit font is distributed under the [SIL Open Font License](assets/OFL.txt).
-- Paper thumbnails show Figure 6 of the 2027 S&P paper, Figure 1 of the [2026 CCS paper](https://arxiv.org/abs/2606.30373), and Figure 2 of the 2025 S&P paper.
+- Paper thumbnails show Figure 2 of the 2027 S&P paper, Figure 1 of the [2026 CCS paper](https://arxiv.org/abs/2606.30373), and Figure 1 of the 2025 S&P paper.
 
-The layout takes inspiration from [Zijie Wang’s homepage](https://kotlinwang.github.io/wzj/). The skyline, avatar and icons were drawn for this site. No tracking or runtime font requests.
+The layout takes inspiration from [Zijie Wang’s homepage](https://kotlinwang.github.io/wzj/). The coastal road, skyline, avatar and icons were drawn for this site. No tracking or runtime font requests.
