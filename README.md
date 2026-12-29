@@ -1,22 +1,23 @@
-# Jiawei Zhou / Kellan
+# Jiawei Zhou (Kellan)
 
-Personal academic homepage: https://kellanz.github.io/
+[English](https://kellanz.github.io/) · [中文](https://kellanz.github.io/zh.html)
 
-A static, responsive site for GitHub Pages. No build step or JavaScript framework.
-
-## Preview
+A bilingual, static research homepage hosted on GitHub Pages. Open `index.html` directly or serve this folder locally.
 
 ```sh
-python3 -m http.server 8765
+python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
-Open http://localhost:8765. All core content and navigation work without JavaScript. JavaScript adds quick navigation (`/`), clipboard actions, and active section indicators. The site honors reduced-motion preferences.
+The two language versions, citations and structured data share one source. Edit content in `_build.py`, layout in `_page.html`, and pixel icons in `_icons.svg`. Run the following command with Python 3.9 or later and commit both generated HTML files. No third-party Python packages are needed.
 
-## Edit
+```sh
+python3 _build.py
+```
 
-- `index.html`: biography, publications, talks, service, experience, and contact details.
-- `assets/style.css`: colors, typography, responsive layouts, and wireframe animation.
-- `assets/main.js`: navigation and copy actions. Update the citation when editing its publication.
-- `file/`: existing paper PDF, preserved at its original URL.
+- `assets/style.css` contains both themes and the responsive layout.
+- `assets/main.js` adds search (press `/`), theme and motion controls, figure previews and clipboard actions.
+- `file/` keeps the existing S&P paper URLs. Update `sitemap.xml` when adding pages or PDFs.
+- The local Outfit font is distributed under the [SIL Open Font License](assets/OFL.txt).
+- Paper thumbnails show Figure 6 of the 2027 S&P paper, Figure 1 of the [2026 CCS paper](https://arxiv.org/abs/2606.30373), and Figure 2 of the 2025 S&P paper.
 
-Fonts load from Google Fonts with local system fallbacks. No analytics or tracking scripts.
+The layout takes inspiration from [Zijie Wang’s homepage](https://kotlinwang.github.io/wzj/). The skyline, avatar and icons were drawn for this site. No tracking or runtime font requests.

@@ -1,0 +1,62 @@
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 16 16">
+    <path fill="#fff8db" d="M1 3h14v11H1z"/>
+    <path fill="#64d8fc" d="M2 5h2v2h2v2h4V7h2V5h2v7H2z"/>
+    <path fill="#16334d" d="M0 3h16v11H0zm2 2v7h12V5h-2v2h-2v2H6V7H4V5zm4 0v1h1v1h2V6h1V5z" fill-rule="evenodd"/>
+    <path fill="#ffc247" d="M6 8h4v2H6z"/>
+  </symbol>
+  <symbol id="i-scholar" viewBox="0 0 16 16">
+    <path fill="#16334d" d="M6 2h4v1h3v1h3v3h-1v6h-2V8h-1v5H4V8H2V7H0V4h3V3h3z"/>
+    <path fill="#4ee3ed" d="M6 4h4v1h3v1h-3v1H6V6H3V5h3zm0 5h4v2H6z"/>
+    <path fill="#ffc247" d="M13 9h2v4h-2z"/>
+  </symbol>
+  <symbol id="i-github" viewBox="0 0 16 16">
+    <path fill="currentColor" d="M3 1h2v1h2v1h2V2h2V1h2v5h1v4h-1v1h-2v4H9v-3H7v3H5v-1H3v-1H2v-2h2v1h1v-1H3v-1H2V6h1z"/>
+    <path fill="#fff9e8" d="M5 6h6v1h1v2h-1v1H5V9H4V7h1z"/><path fill="#143855" d="M6 7h1v2H6zm3 0h1v2H9z"/>
+  </symbol>
+  <symbol id="i-orcid" viewBox="0 0 16 16">
+    <path fill="#16334d" d="M4 0h8v2h2v2h2v8h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
+    <path fill="#b5e56a" d="M4 1h8v2h2v2h1v6h-1v2h-2v2H4v-2H2v-2H1V5h1V3h2z"/>
+    <path fill="#16334d" fill-rule="evenodd" d="M4 4h2v1H4zm0 3h2v5H4zm3-2h4v1h1v5h-1v1H7zm2 2v3h1V7z"/>
+  </symbol>
+  <symbol id="i-news" viewBox="0 0 16 16">
+    <path fill="#16334d" d="M10 2h3v11h-3v-1H7v3H4v-4H2v-1H0V6h2V5h4V4h2V3h2zM14 6h2v3h-2z"/>
+    <path fill="#f7737d" d="M10 4h2v7h-2zM3 6h3v4H3z"/>
+    <path fill="#fff6cf" d="M8 5h2v5H8V9H6V6h2z"/><path fill="#ffc758" d="M4 11h2v3H4z"/>
+  </symbol>
+  <symbol id="i-book" viewBox="0 0 16 16">
+    <path fill="#16334d" d="M0 3h2V2h5v1h2V2h5v1h2v11H9v1H7v-1H0z"/>
+    <path fill="#ffeeb3" d="M1 4h6v8H1z"/><path fill="#fffefa" d="M9 4h6v8H9z"/>
+    <path fill="#359dde" d="M3 6h3v1H3zm0 2h3v1H3zm7 1h3v1h-3z"/><path fill="#e56968" d="M10 2h2v5h-2z"/>
+  </symbol>
+  <symbol id="i-talks" viewBox="0 0 16 16">
+    <path fill="#16334d" d="M5 0h6v1h1v7h-1v1H5V8H4V1h1zm-4 6h2v3h2v1h6V9h2V6h2v4h-2v1h-2v1H9v2h3v2H4v-2h3v-2H5v-1H3v-1H1z"/>
+    <path fill="#f58eab" d="M6 2h4v5H6z"/><path fill="#ffe7a5" d="M6 2h2v4H6z"/>
+  </symbol>
+  <symbol id="i-service" viewBox="0 0 16 16">
+    <path fill="#16334d" d="M6 0h4v1h3v1h2v8h-1v2h-2v2h-2v1H9v1H7v-1H6v-1H4v-2H2v-2H1V2h2V1h3z"/>
+    <path fill="#48d9f5" d="M6 2h4v1h3v6h-1v2h-2v1H9v1H7v-1H6v-1H4V9H3V3h3z"/><path fill="#3456aa" d="M8 3h2v1h2v5h-2v2H8z"/>
+  </symbol>
+  <symbol id="i-work" viewBox="0 0 16 16">
+    <path fill="#16334d" d="M5 1h6v3h5v10H0V4h5zm2 2v1h2V3z"/>
+    <path fill="#ffbb58" d="M2 6h12v2H2zm0 3h12v3H2z"/><path fill="#fff1dc" d="M7 8h2v2H7z"/>
+  </symbol>
+  <symbol id="i-spark" viewBox="0 0 22 24">
+    <path fill="#b76a15" d="M7 4h2v6h2v2h4v2h-4v2H9v6H7v-6H5v-2H1v-2h4v-2h2zM17 0h2v3h3v2h-3v3h-2V5h-3V3h3z"/>
+    <path fill="#ffbd2b" d="M7 6h2v5h2v1h3v2h-3v1H9v5H7v-5H5v-1H2v-2h3v-1h2zM17 1h2v2h2v2h-2v2h-2V5h-2V3h2z"/>
+    <path fill="#fff8bf" d="M7 12h2v2H7z"/>
+  </symbol>
+  <symbol id="i-moon" viewBox="0 0 16 16">
+    <path fill="#153354" d="M5 1h4v2H7v4h2v2h4V7h2v4h-2v2h-2v2H5v-1H3v-2H1V5h2V3h2z"/>
+    <path fill="#fffbee" d="M5 4v4h2v2h2v1h3v1h-2v1H6v-1H4v-2H3V6h1V4z"/>
+    <path fill="#153354" d="M12 1h1v2h2v1h-2v2h-1V4h-2V3h2z"/>
+  </symbol>
+  <symbol id="i-sun" viewBox="0 0 16 16">
+    <path fill="#193755" d="M7 0h2v3H7zm0 13h2v3H7zM0 7h3v2H0zm13 0h3v2h-3zM2 2h2v2H2zm10 10h2v2h-2zM2 12h2v2H2zM12 2h2v2h-2zM6 4h4v1h1v1h1v4h-1v1h-1v1H6v-1H5v-1H4V6h1V5h1z"/>
+    <path fill="#fff5ba" d="M6 6h4v4H6z"/>
+  </symbol>
+  <symbol id="i-pause" viewBox="0 0 16 16"><path fill="currentColor" d="M3 3h3v10H3zm7 0h3v10h-3z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 16 16"><path fill="currentColor" d="M4 2h2v1h2v2h2v1h2v1h2v2h-2v1h-2v1H8v2H6v1H4z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 16 16"><path fill="currentColor" d="M1 2h14v2H1zm0 5h14v2H1zm0 5h14v2H1z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 16 16"><path fill="currentColor" fill-rule="evenodd" d="M3 1h7v2h2v7h-1v1h2v1h1v1h1v2h-3v-1h-1v-1h-1v-2H3V9H1V3h2zm1 2v1H3v4h1v1h5V8h1V4H9V3z"/></symbol>
+</svg>
