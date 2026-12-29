@@ -16,17 +16,17 @@ PAPERS = [
          title="What I See Is What You Leak: Detection and Measurement of Browser-Visible Secrets in the Wild",
          authors="Jiawei Zhou, Lingyun Ying, Zidong Zhang, Yacong Gu",
          pdf="file/sp2027-final.pdf", record="2osOgNQ5qMEC",
-         figure=("Distribution of directly usable API secrets by service", "各类服务中可直接使用的 API 密钥分布")),
+         figure=("KeySifter system architecture · IEEE S&P 2027, Fig. 2", "KeySifter 系统架构 · IEEE S&P 2027，图 2")),
     dict(slug="hubs", year="2026", venue="ACM CCS", conference="ACM Conference on Computer and Communications Security",
          title="Your Space is My Zone: Demystifying the Security Risks of AI-Powered Applications on Pre-Trained Model Hubs",
          authors="Yacong Gu, Lingyun Ying, Zidong Zhang, Yingyuan Pu, Xiaoxue Huang, Jiawei Zhou, Wenjie Zhu, Donghong Sun, Haixin Duan",
          pdf="https://arxiv.org/pdf/2606.30373", record="9yKSN-GCB0IC", arxiv="https://arxiv.org/abs/2606.30373",
-         figure=("Architecture of an AI application on a model hub", "模型托管平台上的 AI 应用架构")),
+         figure=("Architecture of an AI application on a model hub · ACM CCS 2026, Fig. 1", "模型托管平台上的 AI 应用架构 · ACM CCS 2026，图 1")),
     dict(slug="leakage", year="2025", venue="IEEE S&P", conference=SP, pages="449–467",
          title="Hey, Your Secrets Leaked! Detecting and Characterizing Secret Leakage in the Wild",
          authors="Jiawei Zhou, Zidong Zhang, Lingyun Ying, Huajun Chai, Jiuxin Cao, Haixin Duan",
          pdf="file/sp2025c2-final593.pdf", record="d1gkVwhDpl0C",
-         figure=("Monthly statistics on leaked secrets in PyPI packages", "PyPI 软件包密钥泄漏月度统计")),
+         figure=("KEYSENTIAL workflow · IEEE S&P 2025, Fig. 1", "KEYSENTIAL 工作流程 · IEEE S&P 2025，图 1")),
 ]
 
 
@@ -99,7 +99,8 @@ def build(zh):
         pdf = p["pdf"]
         image = "assets/" + p["slug"] + ".png"
         title = escape(p["title"])
-        fig = p["figure"][zh]
+        fig = escape(p["figure"][zh])
+        loading = "eager" if p["slug"] == "browser" else "lazy"
         venue = escape(p["venue"])
         authors = p["authors"].replace("Jiawei Zhou", "<strong>Jiawei Zhou</strong>")
         pages = ", pp. " + p["pages"] if "pages" in p else ""
@@ -112,7 +113,7 @@ def build(zh):
         actions.append(f'<button type="button" data-copy="{escape(citation)}" class="js">{tr("Copy citation","复制引用")}</button>')
         return f'''<article class="pixel panel paper" id="{p["slug"]}">
   <a href="{image}" class="figure" aria-label="{tr("Enlarge figure","放大图片")} · {fig}">
-    <img src="{image}" alt="{fig}" loading="lazy"/>
+    <img src="{image}" alt="{fig}" loading="{loading}"/>
     <span aria-hidden="true">+</span>
   </a>
   <div>
@@ -180,8 +181,9 @@ def build(zh):
         portrait=tr("Pixel illustration of a researcher wearing headphones","戴耳机的研究员像素插画"),
         content="\n".join(content), top=tr("Back to top","回到顶部"), close=tr("Close","关闭"),
         search=tr("Search","搜索"), query=tr("Search papers, talks and experience","搜索论文、演讲和项目经历"),
-        city=tr("View pixel city","查看像素城市"), about=tr("About","简介"),
-        scene=tr("A researcher and a cat on a rooftop overlooking a moonlit city","月光下的城市天台，一位研究员和一只猫"),
+        city=tr("Enlarge pixel art","放大像素插画"), about=tr("About","简介"),
+        scene=tr("A white Japanese sports coupe and a bicycle on a coastal road below a snowy peak", "雪山下的海岸公路，白色日系跑车和一辆公路自行车"),
+        night=tr("A researcher and a cat on a rooftop overlooking a moonlit city","月光下的城市天台，一位研究员和一只猫"),
     )
     html = Template((ROOT / "_page.html").read_text(encoding="utf-8")).substitute(values)
     (ROOT / tr("index.html", "zh.html")).write_text(html, encoding="utf-8")
