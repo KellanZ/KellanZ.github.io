@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fafdff">
+  <title>$title</title>
+  <meta name="description" content="$intro">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$intro">
+  <meta property="og:url" content="$url">
+  <meta property="og:image" content="${base}assets/social.png">
+  <meta property="og:image:alt" content="$scene">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="$url">
+  <link rel="alternate" hreflang="en" href="$base">
+  <link rel="alternate" hreflang="zh-CN" href="${base}zh.html">
+  <link rel="alternate" hreflang="x-default" href="$base">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">$schema</script>
+  <script>
+    document.documentElement.classList.add("enhanced");
+    try {
+      if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
+    } catch {}
+  </script>
+  <script src="assets/main.js" defer></script>
+</head>
+<body id="top">
+  $sprite
+  <a class="skip" href="#main">$skip</a>
+  <div class="city">
+    <picture>
+      <source media="(max-width: 960px)" srcset="assets/panorama.png">
+      <img src="assets/city.png" width="216" height="424" alt="$scene" fetchpriority="high">
+    </picture>
+    <div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+    <button type="button" class="js" id="view-city" aria-label="$city" title="$city"></button>
+  </div>
+  <header class="site-header">
+    <div class="bar pixel">
+      <a href="#top" class="brand"><img src="assets/favicon.svg" width="30" height="30" alt="">Kellan</a>
+      <nav id="links" aria-label="$navigation">
+        $nav
+      </nav>
+      <div class="tools">
+        <button type="button" class="tool js" id="search" title="$search (/)" aria-label="$search" aria-keyshortcuts="/"><svg class="icon"><use href="#i-search"/></svg></button>
+        <a class="tool language" lang="$alt_lang" hreflang="$alt_lang" href="$alt_url">$switch</a>
+        <button type="button" class="tool js" id="motion" aria-label="$pause" title="$pause"><svg class="icon"><use href="#i-pause"/></svg></button>
+        <button type="button" class="tool js" id="theme" aria-label="$theme" title="$theme"><svg class="icon"><use href="#i-moon"/></svg></button>
+        <button type="button" class="tool js" id="menu" aria-label="$menu" aria-expanded="false" aria-controls="links"><svg class="icon"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="about" aria-label="$about">
+      <div class="identity">
+        <h1>Jiawei Zhou<svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></h1>
+        <p class="role">$role <span>·</span> <strong>Xingtu Lab</strong></p>
+      </div>
+      <p class="bio">$bio</p>
+      <div class="profiles">$profiles</div>
+      <div class="portrait pixel">
+        <img src="assets/avatar.png" width="112" height="112" alt="$portrait">
+      </div>
+    </section>
+    $content
+    <footer><span>© 2026 Jiawei Zhou · Kellan</span><a href="#top">$top ↑</a></footer>
+  </main>
+  <dialog id="preview" aria-labelledby="caption">
+    <form method="dialog"><button aria-label="$close" class="tool">×</button></form>
+    <div class="zoom"><img alt=""></div><p id="caption"></p>
+  </dialog>
+  <dialog id="finder" aria-labelledby="search-label">
+    <form method="dialog"><button aria-label="$close" class="tool">×</button></form>
+    <label id="search-label" for="term">$search</label>
+    <input type="search" id="term" autocomplete="off" placeholder="$query">
+    <div id="matches"></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
