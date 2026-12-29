@@ -15,9 +15,14 @@ function setTool(id, icon, label) {
   button.querySelector("use").setAttribute("href", "#i-" + icon);
 }
 
+const landscape = $(".city img");
+const daylightAlt = landscape.alt;
 function theme(dark) {
+  $(".city source").srcset = dark ? "assets/panorama.png" : "assets/bay.png";
+  landscape.src = dark ? "assets/city.png" : "assets/coast.png";
+  landscape.alt = dark ? landscape.dataset.night : daylightAlt;
   root.dataset.theme = dark ? "dark" : "light";
-  $('meta[name="theme-color"]').content = dark ? "#0b1229" : "#fbfdff";
+  $('meta[name="theme-color"]').content = dark ? "#0b1229" : "#f2f9fc";
   if (dark) setTool("#theme", "sun", tr("Light theme", "浅色模式"));
   else setTool("#theme", "moon", tr("Dark theme", "深色模式"));
 }
