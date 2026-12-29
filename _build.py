@@ -134,9 +134,11 @@ def build(zh):
     news_list = "".join(f'<li><time>{year}</time><div>{link(anchor, label)}<span> · </span>{item}</div></li>'
                         for year, anchor, label, item in news)
     talks = [
-        ("2026", tr("Beijing Cyber Security Conference · TSC", "北京网络安全大会 · TSC"), tr("BCS 2026 · 北京网络安全大会", "Beijing Cyber Security Conference (BCS)")),
-        ("2026", tr("Qiangwang Forum", "强网论坛"), tr("Software Supply Chain & AI Security · 软件供应链与 AI 安全分论坛", "软件供应链与 AI 安全分论坛")),
-        ("2025", "IEEE Symposium on Security and Privacy", link("#leakage", "Hey, Your Secrets Leaked!")),
+        ("2026", tr("Beijing Cyber Security Conference · TSC", "北京网络安全大会 · TSC"),
+         tr("BCS 2026 · 北京网络安全大会", "Beijing Cyber Security Conference (BCS)"), tr("Beijing", "北京")),
+        ("2026", tr("Qiangwang Forum", "强网论坛"),
+         tr("Software Supply Chain &amp; AI Security · 软件供应链与 AI 安全分论坛", "软件供应链与 AI 安全分论坛"), tr("Zhengzhou", "郑州")),
+        ("2025", SP, link("#leakage", "Hey, Your Secrets Leaked!"), tr("San Francisco", "旧金山")),
     ]
     service = [
         ("2026", "DataCon · " + tr("AI-powered Vulnerability Discovery", "智能化漏洞挖掘赛道"),
@@ -154,9 +156,13 @@ def build(zh):
     ]
 
     def timeline(key, rows):
-        return '<ul class="pixel panel rows">' + "".join(
-            f'<li id="{key}-{i}"><span class="date">{year}</span><div><h3>{escape(title)}</h3><p>{detail}</p></div></li>'
-            for i, (year, title, detail) in enumerate(rows, 1)) + "</ul>"
+        def row(i, year, title, detail, city=None):
+            location = f' <span class="location">{icon("pin")}{escape(city)}</span>' if city else ""
+            return (f'<li id="{key}-{i}"><span class="date">{year}</span>'
+                    f'<div><h3>{escape(title)}</h3><p>{detail}</p>{location}</div></li>')
+
+        items = "".join(row(i, *item) for i, item in enumerate(rows, 1))
+        return f'<ul class="pixel panel rows">{items}</ul>'
 
     contact = f'''<div class="pixel panel contact">
     {link("mailto:" + EMAIL, icon("mail") + EMAIL)}
